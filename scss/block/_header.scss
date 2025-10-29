@@ -1,0 +1,56 @@
+.header-site {
+  padding: 25px 0;
+}
+.header {
+  @include DisplayFlex($justify: space-between, $align: center, $gap: 0px);
+}
+
+.header__navbar {
+  @include DisplayFlex($justify: start, $align: center, $gap: 30px);
+}
+
+.navbar__link {
+  @include FontStyle(
+    $weight: 400,
+    $w-size: 16px,
+    $height: 146%,
+    $clr: $clr-white
+  );
+  transition: all 0.4s;
+  &:hover {
+    color: $clr-yellow;
+  }
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.active-link {
+  color: $clr-yellow;
+}
+.header__btn {
+  @include BtnStyle(
+    $font-weight: 700,
+    $font-size: 15px,
+    $radius: 90px,
+    $bg-color: $clr-yellow,
+    $color: $clr-white,
+    $padding: 17px 33px
+  );
+}
+.header__menu-btn {
+  display: none;
+}
+
+@media (max-width: 974px) {
+  .navbar,
+  .header__btn {
+    display: none;
+  }
+  .header__menu-btn {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+}

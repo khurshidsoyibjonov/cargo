@@ -1,0 +1,186 @@
+@font-face {
+  font-display: swap;
+  font-family: "Livvic";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/livvic-v15-latin-regular.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Livvic";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/livvic-v15-latin-700.woff2") format("woff2");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Livvic", sans-serif;
+  background-color: #282b38;
+}
+
+.containers {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.header-site {
+  padding: 25px 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0px;
+}
+
+.header__navbar {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar__link {
+  font-family: "Livvic", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 146%;
+  color: #ffffff;
+  transition: all 0.4s;
+}
+.navbar__link:hover {
+  color: #e58d35;
+}
+.navbar__link:active {
+  opacity: 0.7;
+}
+
+.active-link {
+  color: #e58d35;
+}
+
+.header__btn {
+  font-weight: 700;
+  font-size: 15px;
+  border: 0;
+  border-radius: 90px;
+  color: #ffffff;
+  background-color: #e58d35;
+  border: 1px solid #e58d35;
+  padding: 17px 33px;
+  transition: all 0.4s;
+}
+.header__btn:hover {
+  color: #e58d35;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.header__menu-btn {
+  display: none;
+}
+
+@media (max-width: 974px) {
+  .navbar,
+  .header__btn {
+    display: none;
+  }
+  .header__menu-btn {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+}
+.hero-section {
+  padding: 0 50px;
+  margin-bottom: 200px;
+}
+
+.hero-section .swiper {
+  width: 100%;
+  height: calc(100vh - 105px);
+  border-radius: 20px;
+}
+
+.hero-section .swiper .swiper-slide {
+  background-image: url(../../images/hero-bg1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: left center;
+}
+.hero-section .swiper .swiper-slide:nth-child(2) {
+  background-image: url(../../images/hero-bg2.jpg);
+}
+.hero-section .swiper .swiper-slide:nth-child(3) {
+  background-image: url(../../images/hero-bg3.jpg);
+}
+.hero-section .swiper .swiper-slide:nth-child(4) {
+  background-image: url(../../images/her0-bg4.jpg);
+}
+
+.hero {
+  padding: 160px 0;
+}
+
+.hero__text-wrapper {
+  width: 463px;
+}
+
+.hero__title {
+  font-family: "Livvic", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 126%;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.hero__text-p-wrapper {
+  width: 345px;
+}
+
+.hero__text {
+  font-family: "Livvic", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 136%;
+  color: #ffffff;
+  opacity: 0.8;
+  margin-bottom: 37px;
+}
+
+.hero__btn {
+  font-weight: 700;
+  font-size: 16px;
+  border: 0;
+  border-radius: 90px;
+  color: #ffffff;
+  background-color: #e58d35;
+  border: 1px solid #e58d35;
+  padding: 17px 20px;
+  transition: all 0.4s;
+  width: 293px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0px;
+}
+.hero__btn:hover {
+  color: #e58d35;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.swiper-button-next svg path,
+.swiper-button-prev svg path {
+  fill: white;
+}/*# sourceMappingURL=main.css.map */

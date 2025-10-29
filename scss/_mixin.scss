@@ -1,0 +1,39 @@
+@mixin DisplayFlex($justify, $align, $gap) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin BtnStyle(
+  $font-weight,
+  $font-size,
+  $radius,
+  $bg-color,
+  $color,
+  $padding
+) {
+  font-weight: $font-weight;
+  font-size: $font-size;
+  border: 0;
+  border-radius: $radius;
+  color: $color;
+  background-color: $bg-color;
+  border: 1px solid $bg-color;
+  padding: $padding;
+  transition: all 0.4s;
+
+  &:hover {
+    color: $bg-color;
+    background-color: $color;
+    border: 1px solid $color;
+  }
+}
+
+@mixin FontStyle($weight, $w-size, $height, $clr) {
+  font-family: "Livvic", sans-serif;
+  font-weight: $weight;
+  font-size: $w-size;
+  line-height: $height;
+  color: $clr;
+}

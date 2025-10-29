@@ -1,0 +1,77 @@
+.hero-section {
+  padding: 0 50px;
+  margin-bottom: 200px;
+}
+
+.hero-section .swiper {
+  width: 100%;
+  height: calc(100vh - 105px);
+  border-radius: 20px;
+}
+
+.hero-section .swiper .swiper-slide {
+  background-image: url(../../images/hero-bg1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: left center;
+  &:nth-child(2) {
+    background-image: url(../../images/hero-bg2.jpg);
+  }
+  &:nth-child(3) {
+    background-image: url(../../images/hero-bg3.jpg);
+  }
+  &:nth-child(4) {
+    background-image: url(../../images/her0-bg4.jpg);
+  }
+}
+
+.hero {
+  padding: 160px 0;
+}
+.hero__text-wrapper {
+  width: 463px;
+}
+.hero__title {
+  @include FontStyle(
+    $weight: 700,
+    $w-size: 56px,
+    $height: 126%,
+    $clr: $clr-white
+  );
+  margin-bottom: 8px;
+}
+
+.hero__text-p-wrapper {
+  width: 345px;
+}
+.hero__text {
+  @include FontStyle(
+    $weight: 400,
+    $w-size: 20px,
+    $height: 136%,
+    $clr: $clr-white
+  );
+  opacity: 0.8;
+  margin-bottom: 37px;
+}
+
+.hero__btn {
+  @include BtnStyle(
+    $font-weight: 700,
+    $font-size: 16px,
+    $radius: 90px,
+    $bg-color: $clr-yellow,
+    $color: $clr-white,
+    $padding: 17px 20px
+  );
+  width: 293px;
+  @include DisplayFlex($justify: space-between, $align: center, $gap: 0px);
+}
+
+.swiper-button-next svg path,
+.swiper-button-prev svg path {
+  fill: white;
+}
+
+@media (max-width: 964px) {
+}
